@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>승강장의 하루 · ホームの一日 · Platform Haru</title>
+<meta name="description" content="손가락 하나로 승강장 사람들을 돕는 힐링 게임 · A cozy one-finger game on a little train platform in Japan.">
+<link rel="icon" href="assets/icon.png">
+<style>
+:root{--bg:#fff7ec;--ink:#4a3a32;--muted:#8a776b;--accent:#ff6f61;--card:#ffffff;--line:#f0dcc8;--yellow:#f2c230}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(#fff1e4,#ffe4d6) fixed;color:var(--ink);line-height:1.7;word-break:keep-all;
+font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Noto Sans KR","Noto Sans JP","Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 0}
+nav{display:flex;justify-content:flex-end;gap:6px}
+nav a{padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:#fff8;text-decoration:none;font-size:13px;color:var(--ink)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+header{display:flex;gap:22px;align-items:center;margin:22px 0 10px}
+header img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 24px #c9886a40}
+h1{font-size:34px;margin:0}
+.tag{color:var(--accent);font-weight:700;font-size:18px;margin:4px 0 0}
+.lead{font-size:17px;max-width:720px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:16px 2px 22px;scroll-snap-type:x mandatory}
+.shots img{width:220px;border-radius:22px;box-shadow:0 10px 26px #c9886a40;scroll-snap-align:start;flex:none}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.badge{padding:10px 16px;border-radius:14px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.badge.soon{background:#b8a596}
+section[data-lang]{display:none}
+section[data-lang].on{display:block}
+footer{margin-top:30px;border-top:8px dotted var(--yellow);padding:18px;text-align:center;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#ko" data-l="ko">한국어</a><a href="#ja" data-l="ja">日本語</a><a href="#en" data-l="en">English</a></nav>
+
+<section data-lang="ko">
+<header><img src="assets/icon.png" alt=""><div><h1>승강장의 하루</h1><p class="tag">손가락으로 돕는 힐링 지하철 게임</p></div></header>
+<p class="lead">첫차부터 막차까지, 작은 역 '히다마리'의 하루를 지켜 주세요. 날아간 풍선, 길 잃은 아이, 할머니의 무거운 보따리… 손가락 하나면 충분해요. 글도 메뉴도 없어서 아이도 어른도 바로 즐길 수 있어요.</p>
+<div class="badges"><span class="badge soon">App Store · 곧 출시</span><span class="badge soon">Google Play · 곧 출시</span></div>
+<div class="shots"><img src="assets/ko_1.jpg" alt=""><img src="assets/ko_2.jpg" alt=""><img src="assets/ko_3.jpg" alt=""><img src="assets/ko_4.jpg" alt=""></div>
+<p>문의: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#ko">개인정보처리방침</a></p>
+</section>
+
+<section data-lang="ja">
+<header><img src="assets/icon.png" alt=""><div><h1>ホームの一日</h1><p class="tag">指でたすける癒しの駅ゲーム</p></div></header>
+<p class="lead">始発から終電まで、小さな駅「ひだまり」の一日を見守ろう。飛んでいった風船、迷子の子ども、おばあちゃんの重い荷物…指一本でそっと手を貸してあげてください。文字もメニューもないので、子どもも大人もすぐに遊べます。</p>
+<div class="badges"><span class="badge soon">App Store · 近日公開</span><span class="badge soon">Google Play · 近日公開</span></div>
+<div class="shots"><img src="assets/ja_1.jpg" alt=""><img src="assets/ja_2.jpg" alt=""><img src="assets/ja_3.jpg" alt=""><img src="assets/ja_4.jpg" alt=""></div>
+<p>お問い合わせ: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#ja">プライバシーポリシー</a></p>
+</section>
+
+<section data-lang="en">
+<header><img src="assets/icon.png" alt=""><div><h1>Platform Haru</h1><p class="tag">A cozy train station helper</p></div></header>
+<p class="lead">From the first train to the last, look after Hidamari, a little station in Japan. A runaway balloon, a lost child, grandma's heavy bundle... one finger is all it takes. No words, no menus: kids and grown-ups can play right away.</p>
+<div class="badges"><span class="badge soon">App Store · coming soon</span><span class="badge soon">Google Play · coming soon</span></div>
+<div class="shots"><img src="assets/en_1.jpg" alt=""><img src="assets/en_2.jpg" alt=""><img src="assets/en_3.jpg" alt=""><img src="assets/en_4.jpg" alt=""></div>
+<p>Contact: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#en">Privacy policy</a></p>
+</section>
+</div>
+<footer>© 2026 LiveAsFilm</footer>
+<script>
+function show(l){document.querySelectorAll('section[data-lang]').forEach(s=>s.classList.toggle('on',s.dataset.lang===l));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.l===l));document.documentElement.lang=l}
+var h=location.hash.slice(1),n=(navigator.language||'en').slice(0,2);
+show(['ko','ja','en'].includes(h)?h:(['ko','ja'].includes(n)?n:'en'));
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)||'en'));
+</script>
+</body>
+</html>
