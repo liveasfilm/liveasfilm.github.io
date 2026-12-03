@@ -1,0 +1,70 @@
+:root{
+  color-scheme:light;
+  --ink:#4a3a32;--muted:#8a776b;--accent:#f0705f;--accent-ink:#fff;
+  --card:#fffaf4;--line:#f1dcc8;--yellow:#f2c230;--shadow:#c9886a33;
+  --dawn-top:#f3e9ff;--dawn-mid:#ffe9dc;--dawn-low:#fff6ea;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--dawn-low);line-height:1.75;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans KR","Noto Sans JP","Segoe UI",Roboto,sans-serif}
+.sky{position:fixed;inset:0;z-index:-1;
+  background:radial-gradient(60vw 40vw at 85% 0%,#fff3c9aa,transparent 70%),
+             linear-gradient(180deg,var(--dawn-top) 0%,var(--dawn-mid) 45%,var(--dawn-low) 100%)}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:20px 16px 8px}
+nav{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+nav a{padding:5px 13px;border-radius:999px;border:1px solid var(--line);background:#ffffffaa;text-decoration:none;font-size:13px;color:var(--ink)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+
+.hero{text-align:center;padding:34px 0 18px}
+.icon{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 30px var(--shadow)}
+h1{font-size:clamp(30px,7vw,44px);margin:16px 0 0;letter-spacing:-.01em}
+.tag{color:var(--accent);font-weight:700;font-size:18px;margin:2px 0 10px}
+.premise{font-size:17px;color:var(--muted);margin:0 auto 20px;max-width:560px}
+h2{font-size:22px;margin:0 0 12px}
+
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:14px;background:var(--ink);color:#fff;
+  text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 6px 16px var(--shadow)}
+.badge svg{width:20px;height:20px;flex:none}
+.badge:hover{transform:translateY(-1px)}
+
+section{margin:30px 0}
+.watch{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:28px;align-items:center}
+.video{aspect-ratio:9/16;width:100%;border-radius:26px;overflow:hidden;background:#2b2320;box-shadow:0 14px 34px var(--shadow)}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.lead{font-size:17px;margin:0}
+
+.edge{height:14px;margin:8px 0;
+  background:radial-gradient(circle,var(--yellow) 3.2px,transparent 3.6px) 0 0/14px 14px,#f7d873;border-radius:3px;opacity:.9}
+
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots img{width:min(230px,62vw);height:auto;border-radius:22px;box-shadow:0 10px 26px var(--shadow);scroll-snap-align:start;flex:none;background:#fff}
+
+.help{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 22px 8px}
+.help ul{margin:0 0 10px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.help li{background:#fff;border-radius:14px;padding:10px 14px;border-left:5px solid var(--yellow)}
+.help p{color:var(--muted)}
+
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.feat{background:#ffffffc0;border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.feat h3{margin:0 0 4px;font-size:17px}
+.feat p{margin:0;color:var(--muted);font-size:15px}
+
+.closing{text-align:center;padding:10px 0}
+.closing p{font-size:19px;font-weight:700;margin:0 0 12px}
+
+footer{text-align:center;font-size:14px;color:var(--muted);padding:0 16px 26px;max-width:960px;margin:20px auto 0}
+footer p{margin:6px 0}
+
+.pick{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.pick .icon{margin-bottom:10px}
+.lang{display:flex;justify-content:space-between;align-items:center;gap:20px;width:min(340px,100%);padding:14px 20px;border-radius:18px;
+  background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:0 6px 16px var(--shadow)}
+.lang b{font-size:18px}
+.lang span{color:var(--muted);font-size:14px}
+
+@media (max-width:680px){
+  .watch{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .video{max-width:300px}
+}
