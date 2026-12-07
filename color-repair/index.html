@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COLOR REPAIR — 감쪽같은 페인트 보수 챌린지 · Seamless Paint Touch-Up Challenge</title>
+<meta name="description" content="116곳의 실사 보수 현장에서 CIEDE2000 초정밀 색차 판정으로 벗겨진 페인트를 감쪽같이 복원하는 색감 챌린지 게임. English · 한국어 · 日本語">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="COLOR REPAIR — Seamless Paint Touch-Up Challenge">
+<meta property="og:description" content="Match exact paint shades across 116 real rooms & brush seamlessly with CIEDE2000 precision.">
+<meta property="og:image" content="https://liveasfilm.github.io/color-repair/assets/icon.png">
+<meta property="og:url" content="https://liveasfilm.github.io/color-repair/">
+<style>
+  :root{
+    --bg:#1E1A16; --bg-2:#27211B; --panel:#2E261F; --ink:#FDFBF7; --muted:#C7B8A5;
+    --line:#44382D; --gold:#E9C46A; --sage:#8B9E8E; --terra:#C46D4E;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px;overflow-x:hidden;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Noto Sans JP","Segoe UI",Roboto,sans-serif;
+    word-break:keep-all}
+  img{max-width:100%;display:block}
+  a{color:var(--gold)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:12px;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0;text-decoration:none;color:var(--ink)}
+  .brand img{width:34px;height:34px;border-radius:8px}
+  .brand b{font-family:Georgia,serif;font-size:20px;letter-spacing:.04em;white-space:nowrap}
+  .langs{display:flex;gap:6px}
+  .langs a{padding:4px 11px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:12px;color:var(--muted)}
+  .hero{padding:52px 0 36px;text-align:center;
+    background:radial-gradient(ellipse at 50% 0%,#3B2F23 0%,var(--bg) 72%)}
+  .hero .icon{width:124px;height:124px;border-radius:28px;margin:0 auto 18px;box-shadow:0 12px 32px rgba(0,0,0,.45)}
+  h1{font-family:Georgia,serif;font-weight:700;font-size:40px;line-height:1.15;margin:0}
+  .sub{color:var(--gold);font-size:18px;font-weight:600;margin:8px 0 14px}
+  .lead{max-width:640px;margin:0 auto;color:#E6DCCB;font-size:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .card h3{font-size:18px;margin:0 0 6px;color:var(--gold)}
+  .card p{margin:0;color:#DFD4C2;font-size:14px}
+  h2{font-size:24px;margin:44px 0 12px;text-align:center}
+  .support{max-width:680px;margin:28px auto 0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .support p{margin:8px 0;color:#DFD4C2;font-size:15px}
+  hr{border:0;border-top:1px solid var(--line);margin:56px 0 0}
+  footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+  footer a{margin:0 10px}
+  @media (max-width:480px){h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="COLOR REPAIR"><b>COLOR REPAIR</b></a>
+    <nav class="langs">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="#ja">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="icon" src="assets/icon.png" alt="COLOR REPAIR Icon">
+    <h1>COLOR REPAIR</h1>
+    <p class="sub">CIEDE2000 초정밀 페인트 보수 챌린지 · Seamless Paint Touch-Up</p>
+    <p class="lead">116곳의 실사 벽면·욕실·바닥·현관문 현장에서 손상된 페인트 자국을 감쪽같이 복원하세요.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="ko">
+    <h2>주요 기능 &amp; 고객 지원 (한국어)</h2>
+    <div class="grid">
+      <div class="card"><h3>서든데스 러시</h3><p>60초 · ♥3 하트 · 연속 완벽 일치 시 +5초 및 최대 x2.0 콤보 배수, 5R마다 2곳 동시·그라데이션 보스 현장 등장.</p></div>
+      <div class="card"><h3>오늘의 현장</h3><p>매일 자정 갱신되는 전 세계 동일 5개 보수 현장 챌린지! 워들식 이모지 결과표 공유와 연속 출석 스트릭 지원.</p></div>
+      <div class="card"><h3>페인트 조색 &amp; 색감 진단</h3><p>6가지 안료 감법 혼색으로 3회 이내 테스트 도포 도전. 6개 색상군 및 CIELAB 4축 색감 민감도 정밀 진단을 제공합니다.</p></div>
+    </div>
+    <div class="support">
+      <p><strong>고객 지원 및 문의 (Support)</strong></p>
+      <p>결제 복원, 버그 제보, 글로벌 랭킹 기록 삭제 등 모든 문의는 아래 이메일로 연락해 주세요. 영업일 기준 빠르게 회신드립니다.</p>
+      <p>이메일: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#ko">개인정보처리방침 보기</a></p>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="en">
+    <h2>Features &amp; Support (English)</h2>
+    <div class="grid">
+      <div class="card"><h3>Sudden Death Rush</h3><p>60s · ♥3 Hearts · Chain seamless paint matches for +5s bonuses, up to x2.0 multipliers, and Boss sites every 5 rounds.</p></div>
+      <div class="card"><h3>Daily Site Challenge</h3><p>Everyone worldwide plays the exact same 5 repair sites every day, ending in a special Boss site with a shareable emoji grid.</p></div>
+      <div class="card"><h3>Paint Mixing &amp; Vision Test</h3><p>Mix 6 subtractive pigments with up to 3 test coats and receive a full CIELAB 4-axis Color Sensitivity Diagnosis.</p></div>
+    </div>
+    <div class="support">
+      <p><strong>Support &amp; Contact</strong></p>
+      <p>For purchase restoration help, bug reports, or leaderboard data deletion requests, please email us anytime:</p>
+      <p>Email: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#en">Read Privacy Policy</a></p>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="ja">
+    <h2>主な機能・サポート (日本語)</h2>
+    <div class="grid">
+      <div class="card"><h3>サドンデスラッシュ</h3><p>60秒・♥3ハート。完全修復で+5秒＆最大x2.0コンボ、5Rごとに2ヶ所同時・グラデーションのボス現場が登場します。</p></div>
+      <div class="card"><h3>今日の現場</h3><p>毎日0時更新の世界共通5ラウンドチャレンジ。最終5Rボスを攻略し、絵文字グリッド結果をシェアしましょう。</p></div>
+      <div class="card"><h3>ペイント調色＆色彩診断</h3><p>6色顔料の減法混色で最大3回のテスト塗装に挑戦。CIELAB4軸・6色系統の精密色彩感度診断をお届けします。</p></div>
+    </div>
+    <div class="support">
+      <p><strong>サポート・お問い合わせ</strong></p>
+      <p>購入履歴の復元、不具合報告、ランキング記録の削除依頼などは下記メールアドレスまでご連絡ください。</p>
+      <p>メール: <a href="mailto:liveasfilm@gmail.com">liveasfilm@gmail.com</a> · <a href="privacy/#ja">プライバシーポリシーを見る</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 liveasfilm · COLOR REPAIR ·
+    <a href="privacy/">Privacy Policy</a>
+    <a href="mailto:liveasfilm@gmail.com">Support</a>
+  </div>
+</footer>
+</body>
+</html>
